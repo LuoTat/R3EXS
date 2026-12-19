@@ -61,7 +61,7 @@ module R3EXS
     ex_strings
   end
 
-  # 提取指定目录下 R3EXS 格式的 JOSN 文件中的字符串
+  # 提取指定目录下 R3EXS 格式的 JSON 文件中的字符串
   #
   # @param target_dir [Pathname] 目标目录
   # @param output_dir [Pathname] 输出目录
